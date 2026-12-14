@@ -15,8 +15,6 @@ Official source code for polarimetric preprocessing, physical admissibility audi
 > <sup>2</sup>Faculty of Information Technology, Ho Chi Minh City Open University, 97 Vo Van Tan Street, Ho Chi Minh City 700000, Vietnam  
 > <sup>\*</sup>Corresponding Authors: `lengocbich@iuh.edu.vn`; `phamthithuhien@iuh.edu.vn`
 
-Official repository: <https://github.com/Thi-Thu-Hien-Pham/ColoPola-Minimal-Mueller>
-
 ---
 
 ## Overview & Key Findings

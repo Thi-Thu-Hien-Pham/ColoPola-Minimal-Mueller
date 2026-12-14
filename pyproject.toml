@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colopola-minimal-mueller"
+version = "1.0.0"
+description = "Optimal Minimal Mueller Matrix Element Combinations for High-Accuracy, Acquisition-Efficient Deep Learning in Colorectal Cancer Histopathology"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+    { name = "Thai-Chau Nguyen" },
+    { name = "Thanh-Hai Le" },
+    { name = "Ngoc-Bich Le", email = "lengocbich@iuh.edu.vn" },
+    { name = "Thi-Thu-Hien Pham", email = "phamthithuhien@iuh.edu.vn" },
+]
+dependencies = [
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "timm>=1.0.0",
+    "numpy>=1.26.0",
+    "pandas>=2.1.0",
+    "scipy>=1.11.0",
+    "scikit-learn>=1.4.0",
+    "opencv-python>=4.8.0",
+    "tqdm>=4.66.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Thi-Thu-Hien-Pham/ColoPola-Minimal-Mueller"
+Repository = "https://github.com/Thi-Thu-Hien-Pham/ColoPola-Minimal-Mueller"
+
+[tool.setuptools.packages.find]
+where = ["src"]

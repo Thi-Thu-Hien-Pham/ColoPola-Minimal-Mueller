@@ -1,0 +1,13 @@
+execution_mode,model_onnx,n_states,n_stream,sustained_ms_per_sample,sustained_fps,mean_w,peak_w,energy_mj_per_sample
+neon_sequential_4t,densenet121_m22m33_int8,8,100,379.083,2.64,4.3331,4.65,1642.61
+neon_pipelined_2t_2t,densenet121_m22m33_int8,8,100,567.526,1.76,3.8439,4.59,2181.51
+neon_sequential_4t,resnet18_m22m33_int8,8,100,168.821,5.92,4.4116,4.92,744.77
+neon_pipelined_2t_2t,resnet18_m22m33_int8,8,100,269.74,3.71,3.9169,4.6,1056.54
+neon_sequential_4t,mobilenetv2_m22m33_int8,8,100,63.93,15.64,4.3348,4.81,277.12
+neon_pipelined_2t_2t,mobilenetv2_m22m33_int8,8,100,69.037,14.49,4.0654,4.76,280.66
+neon_sequential_4t,dpu_polar_net_m22m33_int8,8,100,45.005,22.22,4.2933,4.49,193.22
+neon_pipelined_2t_2t,dpu_polar_net_m22m33_int8,8,100,35.528,28.15,4.2257,4.66,150.13
+neon_sequential_4t,dpu_polar_net_m22_fp32,4,100,52.961,18.88,4.3263,4.69,229.13
+neon_pipelined_2t_2t,dpu_polar_net_m22_fp32,4,100,57.977,17.25,3.9625,4.67,229.73
+neon_sequential_4t,dpu_polar_net_m22_int8,4,100,36.733,27.22,4.2782,4.51,157.15
+neon_pipelined_2t_2t,dpu_polar_net_m22_int8,4,100,34.976,28.59,4.0566,4.64,141.88

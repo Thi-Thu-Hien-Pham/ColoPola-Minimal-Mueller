@@ -1,0 +1,51 @@
+{
+  "n_folders": 10,
+  "folders": [
+    "cancer/CLC12020",
+    "cancer/CLC22018.5",
+    "cancer/CLC22019.5",
+    "cancer/CLC23016.2",
+    "cancer/CLC23025.2",
+    "normal/NCL0119",
+    "normal/NCL1201",
+    "normal/NCL311.202",
+    "normal/NCL33.205",
+    "normal/NCL37.203"
+  ],
+  "corr_8_minmax_min": 0.976158,
+  "corr_8_minmax_mean": 0.991734,
+  "corr_8_phys_min": 0.909259,
+  "corr_8_phys_mean": 0.939611,
+  "corr_4_minmax_min": 0.895634,
+  "corr_4_minmax_mean": 0.942509,
+  "max_abs_diff_8_mm_mean": 1.377255,
+  "max_abs_diff_4_mm_mean": 1.241569,
+  "max_lsb_diff_nhwc_i8": 0,
+  "model_checks": {
+    "densenet121_m22m33_fp32.onnx": {
+      "agreement_vs_python": "10/10",
+      "python_raw10_acc": 0.9,
+      "neon_raw10_acc": 0.9
+    },
+    "densenet121_m22m33_int8.onnx": {
+      "agreement_vs_python": "10/10",
+      "python_raw10_acc": 0.9,
+      "neon_raw10_acc": 0.9
+    },
+    "resnet18_m22m33_int8.onnx": {
+      "agreement_vs_python": "10/10",
+      "python_raw10_acc": 0.8,
+      "neon_raw10_acc": 0.8
+    },
+    "dpu_polar_net_m22m33_int8.onnx": {
+      "agreement_vs_python": "10/10",
+      "python_raw10_acc": 0.6,
+      "neon_raw10_acc": 0.6
+    },
+    "dpu_polar_net_m22_fp32.onnx": {
+      "agreement_vs_python": "10/10",
+      "python_raw10_acc": 0.9,
+      "neon_raw10_acc": 0.9
+    }
+  }
+}

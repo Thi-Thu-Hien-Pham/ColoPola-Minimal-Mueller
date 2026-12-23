@@ -1,0 +1,11 @@
+execution_mode,model_onnx,preproc_mode,n_stream,sustained_ms_per_sample,sustained_fps,mean_w,peak_w,energy_mj_per_sample
+sequential,densenet121_m22m33_int8,opt_8_downfirst_f32,50,544.896,1.84,4.0758,4.61,2220.89
+pipelined_2stage,densenet121_m22m33_int8,opt_8_downfirst_f32,50,485.011,2.06,4.2324,4.61,2052.76
+sequential,resnet18_m22m33_int8,opt_8_downfirst_f32,50,330.764,3.02,3.959,4.87,1309.49
+pipelined_2stage,resnet18_m22m33_int8,opt_8_downfirst_f32,50,253.565,3.94,4.254,5.18,1078.67
+sequential,mobilenetv2_m22m33_int8,opt_8_downfirst_f32,50,225.642,4.43,3.7446,4.81,844.94
+pipelined_2stage,mobilenetv2_m22m33_int8,opt_8_downfirst_f32,50,189.643,5.27,3.9485,4.64,748.8
+sequential,dpu_polar_net_m22m33_int8,opt_8_downfirst_f32,50,207.185,4.83,3.6733,4.49,761.05
+pipelined_2stage,dpu_polar_net_m22m33_int8,opt_8_downfirst_f32,50,189.056,5.29,3.7569,4.42,710.26
+sequential,dpu_polar_net_m22_int8,opt_4_downfirst_f32,50,115.058,8.69,3.9023,4.48,448.99
+pipelined_2stage,dpu_polar_net_m22_int8,opt_4_downfirst_f32,50,103.435,9.67,4.015,4.52,415.29

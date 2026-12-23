@@ -1,0 +1,13 @@
+io_source,pipeline_mode,n_frames_loaded,n_samples,t_io_ms_mean,t_compute_ms_mean,t_total_ms_mean,t_total_ms_std,fps,mean_w,peak_w,energy_mj_per_sample
+disk_png,naive_36_fullres_f64,36,10,1835.819,1369.396,3205.215,77.645,0.31,3.6559,4.5,11717.94
+disk_png,naive_36_raw_input,36,10,1797.667,830.165,2627.832,106.466,0.38,3.4119,3.82,8965.9
+disk_png,opt_8_fullres_f32_minmax,8,10,357.199,219.799,576.998,21.367,1.73,3.5431,4.11,2044.36
+disk_png,opt_8_downfirst_f32_minmax,8,10,357.214,186.872,544.086,21.38,1.84,3.4078,3.71,1854.13
+disk_png,opt_8_downfirst_f32_phys,8,10,357.764,185.111,542.875,21.322,1.84,3.4003,3.69,1845.94
+disk_png,opt_4_downfirst_f32_minmax,4,10,176.989,94.465,271.454,10.976,3.68,3.4097,3.66,925.58
+camera_ram,naive_36_fullres_f64,36,40,0.0,1366.347,1366.347,5.364,0.73,3.9705,4.48,5425.08
+camera_ram,naive_36_raw_input,36,40,0.0,831.921,831.921,1.85,1.2,3.3848,3.89,2815.89
+camera_ram,opt_8_fullres_f32_minmax,8,40,0.0,223.054,223.054,0.975,4.48,3.7522,4.15,836.94
+camera_ram,opt_8_downfirst_f32_minmax,8,40,0.0,186.679,186.679,0.345,5.36,3.3824,3.77,631.42
+camera_ram,opt_8_downfirst_f32_phys,8,40,0.0,185.112,185.112,0.268,5.4,3.383,3.76,626.24
+camera_ram,opt_4_downfirst_f32_minmax,4,40,0.0,94.499,94.499,0.304,10.58,3.3938,3.76,320.71

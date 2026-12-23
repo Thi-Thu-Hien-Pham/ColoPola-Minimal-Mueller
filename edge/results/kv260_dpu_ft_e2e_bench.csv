@@ -1,0 +1,9 @@
+execution_mode,model_key,preproc_mode,n_stream,sustained_ms_per_sample,sustained_fps,mean_w,peak_w,energy_mj_per_sample
+ps_arm_plus_pl_dpu_pipelined,resnet18_m22m33,opt_8_downfirst_f32,50,189.982,5.26,5.4198,7.64,1029.66
+ps_neon_plus_pl_dpu_pipelined,resnet18_m22m33,neon_8_minmax_nhwc_i8,50,17.718,56.44,6.9244,8.61,122.69
+ps_arm_plus_pl_dpu_pipelined,mobilenetv2_m22m33,opt_8_downfirst_f32,50,190.17,5.26,5.3502,6.69,1017.45
+ps_neon_plus_pl_dpu_pipelined,mobilenetv2_m22m33,neon_8_minmax_nhwc_i8,50,17.399,57.47,6.2895,7.22,109.43
+ps_arm_plus_pl_dpu_pipelined,dpu_polar_net_m22m33,opt_8_downfirst_f32,50,190.053,5.26,5.3362,6.37,1014.16
+ps_neon_plus_pl_dpu_pipelined,dpu_polar_net_m22m33,neon_8_minmax_nhwc_i8,50,17.205,58.12,6.0379,7.04,103.88
+ps_arm_plus_pl_dpu_pipelined,dpu_polar_net_m22,opt_4_downfirst_f32,50,96.432,10.37,5.356,6.25,516.49
+ps_neon_plus_pl_dpu_pipelined,dpu_polar_net_m22,neon_4_minmax_nhwc_i8,50,10.837,92.27,6.1124,6.49,66.24

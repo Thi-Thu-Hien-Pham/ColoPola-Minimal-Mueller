@@ -1,0 +1,5 @@
+model_key,arch,states,fp32_test_acc,onnx_int8_test_acc,vai_ptq_sim_acc,vai_ptq_dpu_acc,vai_ft_sim_acc,vai_ft_tp,vai_ft_tn,vai_ft_fp,vai_ft_fn
+mobilenetv2_m22m33,mobilenetv2,8,0.965217,0.973913,0.5826,0.573913,0.5478,57,6,52,0
+dpu_polar_net_m22m33,dpu_polar_net,8,0.956522,0.973913,0.9478,0.939130,0.9391,55,53,5,2
+dpu_polar_net_m22,dpu_polar_net,4,0.982609,0.930435,0.9826,0.982609,0.9826,57,56,2,0
+resnet18_m22m33,resnet18,8,0.982609,0.982609,0.9913,0.991304,0.9826,56,57,1,1

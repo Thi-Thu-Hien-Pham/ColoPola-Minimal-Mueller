@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "colopola-minimal-mueller"
-version = "1.0.0"
-description = "Optimal Minimal Mueller Matrix Element Combinations for High-Accuracy, Acquisition-Efficient Deep Learning in Colorectal Cancer Histopathology"
+version = "2.0.0"
+description = "Optimal Minimal Mueller Matrix Element Combinations and Real-Time Kria KV260 Edge Deployment for Colorectal Cancer Histopathology"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
@@ -27,9 +27,14 @@ dependencies = [
     "tqdm>=4.66.0",
 ]
 
-[project.urls]
-Homepage = "https://github.com/Thi-Thu-Hien-Pham/ColoPola-Minimal-Mueller"
-Repository = "https://github.com/Thi-Thu-Hien-Pham/ColoPola-Minimal-Mueller"
+[project.optional-dependencies]
+edge = [
+    "onnx>=1.15.0",
+    "onnxruntime>=1.17.0",
+]
+dev = [
+    "pytest>=7.4.0",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

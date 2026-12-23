@@ -1,0 +1,10 @@
+pipeline_mode,n_states,norm_mode,output_layout,threads,n_samples,t_total_ms_mean,t_total_ms_std,t_total_ms_p95,fps,mean_w,peak_w,energy_mj_per_sample
+neon_8_minmax_nchw_f32,8,minmax,nchw_f32,1,100,35.3,0.135,35.539,28.33,3.5505,3.66,125.33
+neon_8_minmax_nchw_f32,8,minmax,nchw_f32,2,100,21.145,0.107,21.253,47.29,3.7643,4.14,79.6
+neon_8_minmax_nchw_f32,8,minmax,nchw_f32,4,100,14.646,0.759,15.378,68.28,4.1697,4.59,61.07
+neon_8_phys_nchw_f32,8,physical,nchw_f32,4,100,14.667,0.59,15.499,68.18,4.1576,4.61,60.98
+neon_4_minmax_nchw_f32,4,minmax,nchw_f32,1,100,18.433,0.14,18.642,54.25,3.5547,3.61,65.53
+neon_4_minmax_nchw_f32,4,minmax,nchw_f32,2,100,11.512,0.117,11.712,86.87,3.7945,3.94,43.68
+neon_4_minmax_nchw_f32,4,minmax,nchw_f32,4,100,8.328,0.43,9.31,120.07,4.071,4.16,33.91
+neon_8_minmax_nhwc_i8,8,minmax,nhwc_i8,4,100,16.024,0.861,16.799,62.41,4.0522,4.61,64.93
+neon_4_minmax_nhwc_i8,4,minmax,nhwc_i8,4,100,9.716,0.511,10.689,102.93,3.9749,4.07,38.62

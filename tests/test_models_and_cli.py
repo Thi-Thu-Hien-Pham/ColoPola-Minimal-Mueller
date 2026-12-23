@@ -113,6 +113,8 @@ def test_stokes_and_8state_inversion():
         "06_eval_native_robustness.py",
         "07_eval_statistical_tests.py",
         "08_eval_validation_and_error_audit.py",
+        "09_train_and_export_edge_models.py",
+        "10_requantize_onnx_int8.py",
     ],
 )
 def test_script_cli_help(script_name: str):

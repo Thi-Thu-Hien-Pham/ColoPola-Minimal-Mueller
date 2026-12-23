@@ -1,0 +1,22 @@
+{
+  "platform": "Linux-5.15.0-1080-xilinx-zynqmp-aarch64-with-glibc2.35",
+  "machine": "aarch64",
+  "python": "3.10.12",
+  "onnxruntime": "1.23.2",
+  "providers": [
+    "AzureExecutionProvider",
+    "CPUExecutionProvider"
+  ],
+  "idle_power": {
+    "available": true,
+    "elapsed_s": 5.0056,
+    "n_samples": 237,
+    "mean_w": 3.167,
+    "peak_w": 3.77,
+    "min_w": 3.14,
+    "std_w": 0.055,
+    "mean_v": 5.0451,
+    "mean_a": 0.6273,
+    "total_energy_j": 15.8529
+  }
+}
